@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Tx360_Dashboard_API</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tx360_Dashboard_API.Domain\Tx360_Dashboard_API.Domain.csproj" />
+    <ProjectReference Include="..\Tx360_Dashboard_API.Application.Contracts\Tx360_Dashboard_API.Application.Contracts.csproj" />
+    <ProjectReference Include="..\Tx360_Dashboard_API.EntityFrameworkCore\Tx360_Dashboard_API.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Volo.Abp.Account.Application" Version="10.0.2" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="10.0.2" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="10.0.2" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="10.0.2" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="10.0.2" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="10.0.2" />
+  </ItemGroup>
+
+</Project>

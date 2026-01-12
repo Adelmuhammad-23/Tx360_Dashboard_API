@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Tx360_Dashboard_API</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Tx360_Dashboard_API.Domain\Tx360_Dashboard_API.Domain.csproj" />
+    <ProjectReference Include="..\Tx360_Dashboard_API.TestBase\Tx360_Dashboard_API.TestBase.csproj" />
+  </ItemGroup>
+
+</Project>

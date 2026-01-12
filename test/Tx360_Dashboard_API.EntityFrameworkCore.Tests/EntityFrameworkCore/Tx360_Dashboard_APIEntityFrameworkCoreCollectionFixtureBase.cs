@@ -1,0 +1,9 @@
+﻿using Tx360_Dashboard_API.EntityFrameworkCore;
+using Xunit;
+
+namespace Tx360_Dashboard_API.EntityFrameworkCore;
+
+public class Tx360_Dashboard_APIEntityFrameworkCoreCollectionFixtureBase : ICollectionFixture<Tx360_Dashboard_APIEntityFrameworkCoreFixture>
+{
+
+}

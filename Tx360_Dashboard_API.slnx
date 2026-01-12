@@ -1,0 +1,35 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Tx360_Dashboard_API.Application.Contracts/Tx360_Dashboard_API.Application.Contracts.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.Application/Tx360_Dashboard_API.Application.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.AuthServer/Tx360_Dashboard_API.AuthServer.csproj" />
+    
+    
+    
+    
+    
+    
+    
+    
+    <Project Path="src/Tx360_Dashboard_API.DbMigrator/Tx360_Dashboard_API.DbMigrator.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.Domain.Shared/Tx360_Dashboard_API.Domain.Shared.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.Domain/Tx360_Dashboard_API.Domain.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.EntityFrameworkCore/Tx360_Dashboard_API.EntityFrameworkCore.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.HttpApi.Client/Tx360_Dashboard_API.HttpApi.Client.csproj" />
+    <Project Path="src/Tx360_Dashboard_API.HttpApi.Host/Tx360_Dashboard_API.HttpApi.Host.csproj" />
+    
+    <Project Path="src/Tx360_Dashboard_API.HttpApi/Tx360_Dashboard_API.HttpApi.csproj" />
+    
+    
+    
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Tx360_Dashboard_API.Application.Tests/Tx360_Dashboard_API.Application.Tests.csproj" />
+    <Project Path="test/Tx360_Dashboard_API.Domain.Tests/Tx360_Dashboard_API.Domain.Tests.csproj" />
+    <Project Path="test/Tx360_Dashboard_API.EntityFrameworkCore.Tests/Tx360_Dashboard_API.EntityFrameworkCore.Tests.csproj" />
+    <Project Path="test/Tx360_Dashboard_API.HttpApi.Client.ConsoleTestApp/Tx360_Dashboard_API.HttpApi.Client.ConsoleTestApp.csproj" />
+    
+    <Project Path="test/Tx360_Dashboard_API.TestBase/Tx360_Dashboard_API.TestBase.csproj" />
+    
+  </Folder>
+</Solution>
